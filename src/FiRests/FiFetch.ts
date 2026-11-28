@@ -1,4 +1,5 @@
 ﻿export class FiFetch {
+  
   static postFormData(url: string, data: FormData) {
     return fetch(url, {
       method: 'POST',
